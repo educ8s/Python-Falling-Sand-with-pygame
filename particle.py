@@ -1,9 +1,10 @@
 import random
 import colorsys
 
+hue = 0.0
 class SandParticle:
 	def __init__(self):
-		self.color = rgb_color((0.1, 0.12), (0.5, 0.7), (0.7, 0.9))
+		self.color = rgb_color((0.1, 0.12))
 
 	def update(self, grid, row, column):
 		if grid.is_cell_empty(row + 1, column):
@@ -20,7 +21,7 @@ class SandParticle:
 
 class RockParticle:
 	def __init__(self):
-		self.color = random_color((0.0, 0.1), (0.1, 0.3), (0.3, 0.5))
+		self.color = rgb_color((0.0, 0.1), (0.1, 0.3), (0.3, 0.5))
 
 def rgb_color(self):
     global hue
